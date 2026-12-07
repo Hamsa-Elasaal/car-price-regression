@@ -1,4 +1,4 @@
-![Regression project: car prices](car-price-regression-cover.jpg)
+![Regression project: car prices](<car-price-cover (2).jpeg>)
 
 # Regression Project: Car Prices
 
@@ -76,7 +76,7 @@ Open `car-price-regression.R` in R or RStudio and install the packages it loads.
 ## Contents
 
 - `README.md`: this file.
-- `car-price-regression-cover.jpg`: the cover image above.
+- `car-price-cover (2).jpeg`: the cover image above.
 - `car-price-regression.R`: the analysis script.
 - `car-price-regression-report.pdf`: the full report, 24 pages, with the R code in the appendix.
 
