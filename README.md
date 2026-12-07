@@ -71,7 +71,7 @@ R: `lm` for the regressions, `vif` for multicollinearity, `anova` for the ANOVA 
 
 ## How to run / reproduce
 
-Open `car-price-regression.R` in R or RStudio and install the packages it loads. Point the `read.csv` call at `car-price-data.csv` from [car-price-econometrics](https://github.com/Hamsa-Elasaal/car-price-econometrics), or at the same dataset from Kaggle, and run the file top to bottom: the scatterplots and correlations, the full model with its summary and ANOVA, the VIF checks with citympg and curbweight removed, the assumption checks, then the log-log model with the same checks again.
+Open `car-price-regression.R` in R or RStudio and install the packages it loads. Point the `read.csv` call at `CarPrice_Assignment.csv` from [car-price-econometrics](https://github.com/Hamsa-Elasaal/car-price-econometrics), or at the same dataset from Kaggle, and run the file top to bottom: the scatterplots and correlations, the full model with its summary and ANOVA, the VIF checks with citympg and curbweight removed, the assumption checks, then the log-log model with the same checks again.
 
 ## Contents
 
@@ -84,7 +84,7 @@ Open `car-price-regression.R` in R or RStudio and install the packages it loads.
 
 - Every figure quoted above comes from the report in this repository, `car-price-regression-report.pdf`.
 - The report is included as submitted, with the four student ID numbers on its cover removed.
-- The data file is not included here; it is the same 205-car dataset published in [car-price-econometrics](https://github.com/Hamsa-Elasaal/car-price-econometrics) as `car-price-data.csv`, originally "Car Price Prediction" on Kaggle.
+- The data file is not included here; it is the same 205-car dataset published in [car-price-econometrics](https://github.com/Hamsa-Elasaal/car-price-econometrics) as `CarPrice_Assignment.csv`, originally "Car Price Prediction" on Kaggle.
 - The report notes its own limitation: the coefficient summary and the ANOVA table disagree on which predictors are significant in the full model, and it treats that as evidence that the assumptions fail.
 
 ---
