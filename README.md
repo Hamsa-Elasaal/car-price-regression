@@ -4,6 +4,8 @@
 
 Which car specifications determine the price, and which regression model fits the data best?
 
+This is the regression project: variable selection, assumption checks and model comparison on the 205 cars, ending in the specification that fits best. The econometric paper on the same data, [car-price-econometrics](https://github.com/Hamsa-Elasaal/car-price-econometrics), tests interactions and simultaneity instead.
+
 ## The question
 
 The dataset has 26 variables, categorical and numerical. This project keeps only the numerical ones, thirteen explanatory variables against price, and asks a straight regression question: which of them carry the price, what goes wrong with the assumptions when they are all in one model, and which specification ends up fitting best.
